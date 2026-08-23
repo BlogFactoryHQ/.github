@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/content-inventory.png" alt="BlogFactory Content inventory" width="920" />
+  <img src="assets/one-control-plane.png" alt="BlogFactory connects sources, review, growth, and CMS draft delivery in one control plane" width="920" />
 </p>
 
 <h1 align="center">BlogFactory</h1>
@@ -18,6 +18,10 @@
 
 <p align="center">
   <sub>Self-hosted · Bring your own AI · Site-scoped · Never publishes live</sub>
+</p>
+
+<p align="center">
+  <img src="assets/signal-to-reviewed-drafts.png" alt="BlogFactory turns source signals into reviewed CMS drafts while keeping live publishing locked" width="920" />
 </p>
 
 ## One control plane, one approval path
