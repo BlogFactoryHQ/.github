@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/one-control-plane.png" alt="BlogFactory connects sources, review, growth, and CMS draft delivery in one control plane" width="920" />
+
 </p>
 
 <h1 align="center">BlogFactory</h1>
