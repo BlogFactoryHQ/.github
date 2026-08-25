@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://blogfactory.io">Website</a> ·
+  <a href="https://blogfactory.io/open-source-tools/">Free & Open Source Tools</a> ·
   <a href="https://github.com/BlogFactoryHQ/blogfactory">Repository</a> ·
   <a href="https://github.com/BlogFactoryHQ/blogfactory/blob/main/docs/self-hosting.md">Self-host</a> ·
   <a href="https://github.com/BlogFactoryHQ/blogfactory/blob/main/docs/mcp.md">MCP guide</a> ·
@@ -43,6 +44,8 @@ BlogFactory connects evidence, agent work, editorial review, and CMS delivery wi
 </p>
 
 ## The BlogFactoryHQ ecosystem
+
+Explore the independent projects in the [Free & Open Source Tools hub](https://blogfactory.io/open-source-tools/).
 
 | Project | Boundary |
 | --- | --- |
