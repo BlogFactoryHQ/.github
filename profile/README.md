@@ -42,6 +42,16 @@ BlogFactory connects evidence, agent work, editorial review, and CMS delivery wi
   <img src="assets/mcp-connections.png" alt="BlogFactory MCP Connections" width="920" />
 </p>
 
+## The BlogFactoryHQ ecosystem
+
+| Project | Boundary |
+| --- | --- |
+| [BlogFactory](https://github.com/BlogFactoryHQ/blogfactory) | Self-hosted, multi-site control plane for evidence, agent work, human review, and draft-only CMS delivery |
+| [Ghost Publisher MCP](https://github.com/BlogFactoryHQ/ghost-publisher-mcp) | Independent local MCP server for Ghost drafts, diagnostics, scheduling, and separately approved publishing |
+| [Source-Backed Blog Writer](https://github.com/BlogFactoryHQ/source-backed-blog-writer-skill) | Portable Agent Skill for researching, drafting, refreshing, and auditing evidence-backed articles |
+
+The projects work independently or together. Installing one does not install the others or widen their authority boundaries.
+
 ## Build with us
 
 The self-hosted release is currently being prepared in public. BlogFactory Cloud is coming soon; the roadmap records the remaining launch gates.
